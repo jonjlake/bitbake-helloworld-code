@@ -1,7 +1,7 @@
 
 
-export PATH=/home/ubuntu/git/bitbake/bin:$PATH 
+export PATH=/root/bitbake/bin:$PATH 
 
-export BBPATH="/home/ubuntu/git/bbhello/hello"
+export BBPATH="/root/bitbake-helloworld-code/hello"
 
 
