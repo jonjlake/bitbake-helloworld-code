@@ -1,0 +1,2 @@
+https://docs.yoctoproject.org/bitbake/bitbake-user-manual/bitbake-user-manual-hello.html
+https://docs.yoctoproject.org/brief-yoctoprojectqs/index.html
